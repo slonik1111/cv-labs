@@ -1,0 +1,62 @@
+# Image files
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.tiff
+*.tif
+*.webp
+*.svg
+*.ico
+*.raw
+*.heic
+*.heif
+
+# Photoshop files
+*.psd
+*.psb
+
+# Illustrator files
+*.ai
+
+# Other image formats
+*.eps
+*.indd
+*.cdr
+*.dng
+*.nef
+*.cr2
+*.arw
+
+# Thumbnails
+.thumbs
+._*
+
+# Directory for image assets (optional)
+/images/
+/assets/
+/static/images/
+
+# macOS image related
+.DS_Store
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Log files
+*.log
+
+# Environment files
+.env
+.env.local
+.env.production
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
